@@ -70,7 +70,7 @@ object depends {
   def nativeTest =
     Seq(
       libraryDependencies ++= Seq(
-        "org.scala-native" %% "test-interface" % nativeVersion,
+        "org.scala-native" %% "test-interface-sbt-defs" % nativeVersion,
         ("org.portable-scala" %% "portable-scala-reflect" % "1.1.3").cross(CrossVersion.for3Use2_13)
       )
     )
