@@ -322,8 +322,7 @@ lazy val commonNativeSettings =
   depends.nativeTest ++
     testNativeSettings ++
     Seq(
-      mimaPreviousArtifacts := Set.empty,
-      libraryDependencySchemes += "org.scala-native" % "test-interface_native0.5_3" % VersionScheme.Always
+      mimaPreviousArtifacts := Set.empty
     )
 
 /** MODULES (sorted in alphabetical order) */
